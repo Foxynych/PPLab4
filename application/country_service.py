@@ -30,3 +30,4 @@ class CountryService:
         country1 = await self.repository.get_by_name(name1)
         country2 = await self.repository.get_by_name(name2)
         return country1, country2
+    

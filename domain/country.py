@@ -14,3 +14,4 @@ class Country:
     flag_url: Optional[str] = None
     currency: Optional[str] = None
     languages: list[str] = field(default_factory=list)
+    

@@ -1,0 +1,32 @@
+[
+  {
+    "name": { "common": "Finland", "official": "Republic of Finland" },
+    "capital": ["Helsinki"],
+    "population": 5530719,
+    "area": 338424.0,
+    "region": "Europe",
+    "flags": { "png": "https://example.com/finland.png" },
+    "currencies": { "EUR": { "name": "Euro" } },
+    "languages": { "fin": "Finnish", "swe": "Swedish" }
+  },
+  {
+    "name": { "common": "Japan", "official": "Japan" },
+    "capital": ["Tokyo"],
+    "population": 125836021,
+    "area": 377930.0,
+    "region": "Asia",
+    "flags": { "png": "https://example.com/japan.png" },
+    "currencies": { "JPY": { "name": "Japanese yen" } },
+    "languages": { "jpn": "Japanese" }
+  },
+  {
+    "name": { "common": "Germany", "official": "Federal Republic of Germany" },
+    "capital": ["Berlin"],
+    "population": 83240525,
+    "area": 357114.0,
+    "region": "Europe",
+    "flags": { "png": "https://example.com/germany.png" },
+    "currencies": { "EUR": { "name": "Euro" } },
+    "languages": { "deu": "German" }
+  }
+]
