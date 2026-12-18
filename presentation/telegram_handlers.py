@@ -22,7 +22,6 @@ def _format_country(country: Country) -> str:
     lines = [
         f"🌍 <b>{html.escape(country.name)}</b>",
         f"🏛 Столица: {html.escape(country.capital)}",
-        f"👥 Население: {_fmt_int(country.population)}",
         f"📐 Площадь: {_fmt_int(country.area)} км²",
         f"🌐 Регион: {html.escape(country.region)}",
     ]
@@ -142,10 +141,8 @@ async def cmd_compare(message: types.Message, service: CountryService) -> None:
         text = (
             "⚖️ <b>Сравнение</b>\n\n"
             f"🌍 <b>{html.escape(c1.name)}</b>\n"
-            f"👥 Население: {_fmt_int(c1.population)}\n"
             f"📐 Площадь: {_fmt_int(c1.area)} км²\n\n"
             f"🌍 <b>{html.escape(c2.name)}</b>\n"
-            f"👥 Население: {_fmt_int(c2.population)}\n"
             f"📐 Площадь: {_fmt_int(c2.area)} км²"
         )
         await message.answer(text, parse_mode="HTML")

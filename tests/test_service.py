@@ -1,5 +1,6 @@
 import unittest
 from application.country_service import CountryService
+from domain.exceptions import CountryNotFoundError
 from domain.repository import CountryRepository
 from domain.country import Country
 

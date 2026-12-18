@@ -18,10 +18,10 @@ from presentation.telegram_handlers import router
 
 BOT_TOKEN = "9125173800:AAGmSMrFVsRlYcbaVrWCp-WSZLbwDI_fQsE"
 
-BOTGATE_API_KEY = "bg_live_8a3ac5e216bcebb79ab38c0570afd99c"
+BOTGATE_API_KEY = "bg_live_d2d3755858cc34d9793c891bc7b3e680"
 BOTGATE_BOT_ID = "bot_LP9DVmthBFd2"
 
-WEBHOOK_BASE_URL = "https://equally-auspicious-diver.cloudpub.ru"
+WEBHOOK_BASE_URL = "https://quickly-magnetic-opah.cloudpub.ru"
 WEBHOOK_PATH = "/webhook"
 WEBHOOK_SECRET = "my-secret"
 
